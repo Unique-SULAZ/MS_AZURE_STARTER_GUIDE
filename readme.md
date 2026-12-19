@@ -1,2 +1,2 @@
-<h1> in this repo i will document everything I have learned while prepping for the ASC900 </h1> 
+<h1> EVERYTHING I HAVE LEARNED FROM THE ISC900 PREP WILL BE DOCUMENTED RIGHT HERE </h1> 
 
